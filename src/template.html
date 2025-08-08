@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Notes App</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <loading-spinner id="loading-spinner"></loading-spinner>
+    <div class="container">
+      <app-bar></app-bar>
+
+      <main class="main-content">
+        <note-input></note-input>
+
+        <section class="my-notes">
+          <h4>Catatan Saya</h4>
+          <p>Terakhir dilihat</p>
+          <div class="notes-list" id="notes-list"></div>
+        </section>
+
+        <section class="archived-notes">
+          <h4>Catatan Terarsip</h4>
+          <p>Catatan yang telah diarsipkan</p>
+          <div class="notes-list" id="archived-notes-list"></div>
+        </section>
+      </main>
+    </div>
+    <footer>
+      <footer-bar></footer-bar>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.2/anime.min.js"></script>
+  </body>
+</html>
